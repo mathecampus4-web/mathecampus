@@ -1,186 +1,86 @@
-Wida Nouri, [30.12.2026 15:50]
 <!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#09182e">
-<meta name="description" content="MatheCampus – individuelle Online-Nachhilfe und persönliche Lernförderung für Schülerinnen und Schüler.">
-<title>MatheCampus – Die digitale Lernakademie</title>
+<title>MatheCampus – Die digitale Mathematikschule</title>
+<meta name="description" content="Persönlicher Online-Mathematikunterricht von der Vorschule bis zum Abitur. Jetzt kostenlose Probestunde vereinbaren.">
 
 <style>
 :root {
- --navy:#09182e;
- --navy2:#112947;
- --gold:#d8b66e;
- --light:#f7f5f0;
- --white:#fff;
- --muted:#aebbd0;
+  --navy:#0b1c34;
+  --gold:#d8b66e;
+  --cream:#f7f5f0;
+  --white:#fff;
+  --text:#28384c;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
- font-family:Arial,Helvetica,sans-serif;
- background:var(--light);
- color:var(--navy);
- line-height:1.7;
-}
-a{text-decoration:none;color:inherit}
-header{
- background:var(--navy);
- color:white;
- padding:17px 7%;
- display:flex;
- justify-content:space-between;
- align-items:center;
- position:sticky;
- top:0;
- z-index:20;
- border-bottom:1px solid #293d59;
-}
-.logo{font-size:25px;font-weight:800;letter-spacing:1px}
-.logo span{color:var(--gold)}
-nav{display:flex;align-items:center;gap:23px;font-size:14px}
-nav a:hover{color:var(--gold)}
-.btn{
- display:inline-block;
- padding:13px 24px;
- background:var(--gold);
- color:var(--navy);
- border-radius:4px;
- font-weight:bold;
- border:0;
- cursor:pointer;
- transition:.2s;
-}
-.btn:hover{background:#efd397;transform:translateY(-2px)}
-.hero{
- background:linear-gradient(120deg,#09182e,#163657);
- color:white;
- padding:105px 8%;
- display:grid;
- grid-template-columns:1.2fr .8fr;
- gap:45px;
- align-items:center;
-}
-.eyebrow{
- color:var(--gold);
- text-transform:uppercase;
- letter-spacing:3px;
- font-size:12px;
- font-weight:bold;
- margin-bottom:18px;
-}
-h1{font-size:clamp(39px,5vw,65px);line-height:1.15;margin-bottom:25px}
-.hero p{font-size:18px;color:#c4cede;max-width:620px;margin-bottom:30px}
-.hero-art{
- padding:40px 25px;
- border:1px solid #64748a;
- border-radius:10px;
- background:#ffffff08;
- text-align:center;
-}
-.math{font-size:90px;color:var(--gold);line-height:1.5}
-.hero-art h2{color:var(--gold);font-size:23px}
-section{padding:85px 8%}
-.heading{text-align:center;margin-bottom:45px}
-.heading h2{font-size:35px;margin-bottom:10px}
-.heading p{color:#718096}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{
- background:white;
- padding:30px;
- border:1px solid #e8e2d7;
- border-radius:7px;
- box-shadow:0 8px 25px #09182e09;
-}
-.card h3{font-size:21px;margin-bottom:12px}
-.card p{color:#65758a;font-size:15px}
-.number{color:#b18b46;font-size:31px;font-weight:bold;margin-bottom:15px}
-.dark{background:var(--navy);color:white}
-.dark .heading p{color:var(--muted)}
-.dark .card{background:var(--navy2);border-color:#30445e}
-.dark .card p{color:#c1ccda}
-.split{
- display:grid;
- grid-template-columns:1fr 1fr;
- gap:55px;
- align-items:center;
-}
-.split h2{font-size:36px;line-height:1.25;margin-bottom:20px}
-.split p{margin-bottom:17px;color:#c1ccda}
-.gold{color:var(--gold);font-weight:bold;margin-right:8px}
-.benefit{
- background:#142c49;
- padding:32px;
- border:1px solid #536078;
- border-radius:8px;
-}
-.benefit h3{color:var(--gold);font-size:25px;margin-bottom:15px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
-.step h3{margin:10px 0}
-.step p{color:#c0ccda}
-.formbox{
- max-width:850px;
- margin:auto;
- padding:38px;
- background:white;
- border-radius:8px;
- box-shadow:0 10px 40px #09182e12;
-}
-.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:19px}
-.field{display:flex;flex-direction:column;gap:6px}
-.full{grid-column:1/-1}
-label{font-weight:bold;font-size:14px}
-input,select,textarea{
- width:100%;
- padding:13px;
- border:1px solid #d5dce5;
- border-radius:4px;
- font:inherit;
- background:white;
-}
-textarea{min-height:110px}
-input:focus,select:focus,textarea:focus{
- outline:2px solid var(--gold);
-}
-.formbox .btn{width:100%;margin-top:22px;font-size:16px}
-.small{font-size:12px;color:#78869a;margin-top:12px}
-.legal{max-width:900px;margin:auto}
-.legal h2{margin-bottom:15px}
-.legal p{margin-bottom:15px;color:#596b80}
-footer{
- background:#050f20;
- color:#b6c2d1;
- padding:45px 8%;
-}
-.footergrid{
- display:grid;
-
-Wida Nouri, [30.12.2026 15:50]
-grid-template-columns:2fr 1fr 1fr;
- gap:30px;
-}
-footer h3{color:white;margin-bottom:12px}
-footer a:hover{color:var(--gold)}
-footer p{font-size:14px}
-.copyright{
- border-top:1px solid #304057;
- margin-top:30px;
- padding-top:20px;
- font-size:12px;
-}
-@media(max-width:800px){
- header{padding:15px 5%}
- nav{gap:10px}
- nav a:not(.navbutton){display:none}
- .hero{grid-template-columns:1fr;padding:75px 7%}
- section{padding:65px 6%}
- .cards,.steps,.split{grid-template-columns:1fr}
- .formgrid{grid-template-columns:1fr}
- .full{grid-column:auto}
- .footergrid{grid-template-columns:1fr}
- .hero-art{padding:20px}
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth;scroll-padding-top:80px}
+body {font-family:Arial,sans-serif;background:var(--cream);color:var(--text);line-height:1.7}
+.container {width:90%;max-width:1100px;margin:auto}
+header {background:var(--navy);color:white;position:sticky;top:0;z-index:10}
+.nav {min-height:75px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo {font-size:26px;font-weight:bold}
+.logo span {color:var(--gold)}
+nav {display:flex;gap:22px;align-items:center}
+nav a {color:white;text-decoration:none;font-size:14px}
+nav a:hover {color:var(--gold)}
+.btn {display:inline-block;background:var(--gold);color:var(--navy);padding:13px 23px;border-radius:5px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
+.btn:hover {background:#edcf91}
+.hero {background:linear-gradient(120deg,#0b1c34,#1a3b5c);color:white;padding:100px 0}
+.hero-content {max-width:760px}
+.eyebrow {color:var(--gold);font-size:13px;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
+h1 {font-size:clamp(38px,6vw,62px);line-height:1.15;margin:18px 0}
+.hero p {font-size:19px;color:#d4deea;margin-bottom:28px}
+section {padding:75px 0}
+.heading {text-align:center;max-width:720px;margin:0 auto 40px}
+.heading h2 {font-size:36px;color:var(--navy);line-height:1.2;margin:10px 0}
+.heading p {color:#68778a}
+.cards {display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card {background:white;border:1px solid #e6e1d8;border-radius:9px;padding:27px}
+.card h3 {color:var(--navy);margin-bottom:10px}
+.card p {color:#68778a;font-size:15px}
+.number {font-size:30px;font-weight:bold;color:#b18b46;margin-bottom:8px}
+.dark {background:var(--navy);color:white}
+.dark h2 {color:white}
+.dark p {color:#d1dbe7}
+.features {max-width:750px;margin:auto}
+.features p {margin:12px 0}
+.gold {color:var(--gold)}
+.price-card {max-width:520px;margin:auto;background:#142b48;color:white;border:1px solid var(--gold);border-radius:12px;padding:35px;text-align:center}
+.price-card h3 {color:var(--gold);font-size:24px}
+.price {font-size:49px;color:var(--gold);font-weight:bold;margin:10px 0 0}
+.price-card ul {list-style:none;margin:20px 0}
+.price-card li {padding:5px}
+.price-card li:before {content:"✓ ";color:var(--gold);font-weight:bold}
+.note {font-size:13px;color:#c5d0df;margin-top:16px}
+.steps {display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.step h3 {color:var(--navy);margin:10px 0}
+.step p {color:#68778a}
+.contact {background:white;max-width:800px;margin:auto;padding:30px;border-radius:10px;box-shadow:0 8px 30px #0000000c}
+.form-grid {display:grid;grid-template-columns:1fr 1fr;gap:17px}
+.field {display:flex;flex-direction:column;gap:6px}
+.full {grid-column:1/-1}
+label {font-weight:bold;font-size:14px;color:var(--navy)}
+input,select,textarea {width:100%;padding:12px;border:1px solid #d5dce5;border-radius:5px;font:inherit}
+textarea {min-height:100px}
+.contact button {width:100%;margin-top:20px;font-size:16px}
+.small {font-size:12px;color:#68778a;margin-top:10px}
+details {background:white;border:1px solid #e6e1d8;border-radius:7px;padding:17px;margin:12px auto;max-width:800px}
+summary {font-weight:bold;color:var(--navy);cursor:pointer}
+details p {margin-top:10px;color:#68778a}
+footer {background:#050f20;color:#c4cede;padding:40px 0}
+footer a {color:var(--gold)}
+.legal {background:#fff8e9;border:1px dashed #b18b46;padding:20px;border-radius:7px;font-size:14px}
+@media(max-width:750px) {
+  .nav {flex-wrap:wrap;padding:14px 0}
+  nav {gap:12px;flex-wrap:wrap}
+  nav a {font-size:12px}
+  .hero {padding:70px 0}
+  .cards,.steps,.form-grid {grid-template-columns:1fr}
+  .full {grid-column:auto}
+  section {padding:55px 0}
+  .heading h2 {font-size:29px}
 }
 </style>
 </head>
@@ -188,311 +88,317 @@ footer p{font-size:14px}
 <body>
 
 <header>
- <a href="#start" class="logo">Mathe<span>Campus</span></a>
- <nav>
-  <a href="#angebot">Angebot</a>
-  <a href="#konzept">Über uns</a>
-  <a href="#ablauf">Ablauf</a>
-  <a href="#kontakt" class="btn navbutton">Jetzt anmelden</a>
- </nav>
+<div class="container nav">
+  <a href="#start" class="logo" style="color:white;text-decoration:none">Mathe<span>Campus</span></a>
+  <nav>
+    <a href="#angebot">Angebot</a>
+    <a href="#konzept">Konzept</a>
+    <a href="#preise">Preise</a>
+    <a href="#kontakt" class="btn">Probestunde</a>
+  </nav>
+</div>
 </header>
 
 <main>
 
 <section class="hero" id="start">
- <div>
-  <div class="eyebrow">Die digitale Lernakademie</div>
-  <h1>Gemeinsam besser <span style="color:#d8b66e">lernen.</span></h1>
+<div class="container hero-content">
+  <div class="eyebrow">Die digitale Mathematikschule</div>
+  <h1>Mathematik verstehen.<br><span class="gold">Selbstvertrauen gewinnen.</span></h1>
   <p>
-   Willkommen bei MatheCampus. Wir begleiten Schülerinnen und
-   Schüler mit individueller Online-Lernförderung, persönlicher
-   Betreuung und einem klaren Lernkonzept.
+    Persönlicher Online-Mathematikunterricht von der Vorschule
+    bis zum Abitur. Individuell, verständlich und Schritt für Schritt.
   </p>
-  <a href="#kontakt" class="btn">Unterricht anfragen →</a>
- </div>
- <div class="hero-art">
-  <div class="math">∑ π ∞</div>
-  <h2>Deine Zukunft beginnt mit Lernen.</h2>
-  <p style="color:#c4cede;margin-top:10px">
-   Persönlich. Digital. Individuell.
-  </p>
- </div>
+  <a href="#kontakt" class="btn">20 Minuten kostenlos kennenlernen</a>
+</div>
 </section>
 
 <section id="angebot">
- <div class="heading">
-  <div class="eyebrow">Unser Angebot</div>
-  <h2>Individuelle Förderung</h2>
-  <p>Jeder Schüler hat eigene Stärken und Herausforderungen.</p>
- </div>
+<div class="container">
+  <div class="heading">
+    <div class="eyebrow">Unser Angebot</div>
+    <h2>Mathematik für jede Lernstufe</h2>
+    <p>Wir unterstützen Schülerinnen und Schüler entsprechend ihrem Lernstand und ihren individuellen Zielen.</p>
+  </div>
 
- <div class="cards">
-  <div class="card">
-   <div class="number">01</div>
-   <h3>Mathematik</h3>
-   <p>Individueller Online-Einzelunterricht für verschiedene Klassenstufen, von den Grundlagen bis zur Oberstufe.</p>
+  <div class="cards">
+    <div class="card">
+      <div class="number">01</div>
+      <h3>Vorschule und Grundschule</h3>
+      <p>Zahlenverständnis, Rechnen, Einmaleins und mathematische Grundlagen spielerisch und verständlich lernen.</p>
+    </div>
+    <div class="card">
+      <div class="number">02</div>
+      <h3>Klasse 5–10</h3>
+      <p>Bruchrechnung, Gleichungen, Algebra, Geometrie, Funktionen und Vorbereitung auf Klassenarbeiten.</p>
+    </div>
+    <div class="card">
+      <div class="number">03</div>
+      <h3>Oberstufe und Abitur</h3>
+      <p>Analysis, Stochastik, analytische Geometrie und gezielte Abiturvorbereitung.</p>
+    </div>
   </div>
-  <div class="card">
-   <div class="number">02</div>
-   <h3>Prüfungsvorbereitung</h3>
-   <p>Gezielte Vorbereitung auf Klassenarbeiten, Abschlussprüfungen und wichtige schulische Herausforderungen.</p>
-  </div>
-  <div class="card">
-   <div class="number">03</div>
-   <h3>Lernbegleitung</h3>
-   <p>Wir helfen dabei, Wissenslücken zu schließen, Zusammenhänge zu verstehen und Sicherheit zu gewinnen.</p>
-  </div>
- </div>
+</div>
 </section>
 
 <section class="dark" id="konzept">
- <div class="split">
-  <div>
-   <div class="eyebrow">Unsere Philosophie</div>
-   <h2>Mehr verstehen. Mit mehr Selbstvertrauen lernen.</h2>
-   <p>
-    Bei MatheCampus steht der einzelne Schüler im Mittelpunkt.
-    Unser Ziel ist eine persönliche und nachhaltige Lernförderung.
-   </p>
-   <p><span class="gold">✓</span> Online-Unterricht von zu Hause</p>
-   <p><span class="gold">✓</span> Individuelle Betreuung</p>
-   <p><span class="gold">✓</span> Persönliche Lernziele</p>
-   <p><span class="gold">✓</span> Austausch mit den Eltern</p>
-   <p><span class="gold">✓</span> Flexible Unterrichtsorganisation</p>
-  </div>
-  <div class="benefit">
-   <h3>Eine Akademie mit Zukunft.</h3>
-   <p>
-    MatheCampus startet mit Mathematik und soll langfristig
-    zu einer umfassenden digitalen Lernakademie wachsen.
-    Weitere Fächer und qualifizierte Lehrkräfte können
-    künftig integriert werden.
-   </p>
-  </div>
- </div>
+<div class="container features">
+  <div class="eyebrow">Unser Lernkonzept</div>
+  <h2 style="font-size:36px;margin:12px 0 20px">Persönlich lernen. Nachhaltig verstehen.</h2>
+  <p>Bei MatheCampus steht jedes Kind im Mittelpunkt. Unser Ziel ist nicht nur, Aufgaben zu lösen, sondern Mathematik wirklich verständlich zu machen.</p>
+  <p><span class="gold">✓</span> Individueller Einzelunterricht</p>
+  <p><span class="gold">✓</span> Feste wöchentliche Unterrichtstermine</p>
+  <p><span class="gold">✓</span> Online-Unterricht über Zoom</p>
+  <p><span class="gold">✓</span> Gezieltes Schließen von Lernlücken</p>
+  <p><span class="gold">✓</span> Vorbereitung auf Klassenarbeiten und Prüfungen</p>
+  <p><span class="gold">✓</span> Persönliche Lernziele und regelmäßige Übungen</p>
+</div>
 </section>
 
 <section id="ablauf">
- <div class="heading">
-  <div class="eyebrow">So funktioniert es</div>
-  <h2>In drei Schritten zum Unterricht</h2>
-  <p>Einfach, transparent und persönlich.</p>
- </div>
- <div class="steps">
-  <div class="step">
-   <div class="number">01</div>
-   <h3>Anfrage senden</h3>
-   <p>Eltern übermitteln die wichtigsten Informationen und ihren gewünschten Unterricht.</p>
+<div class="container">
+  <div class="heading">
+    <div class="eyebrow">So funktioniert es</div>
+    <h2>In drei Schritten zum Unterricht</h2>
   </div>
-  <div class="step">
-   <div class="number">02</div>
-   <h3>Beratung und Vertrag</h3>
-   <p>Wir besprechen den Bedarf, die Unterrichtszeiten und die Konditionen. Anschließend wird ein Vertrag angeboten.</p>
+  <div class="steps">
+    <div class="step">
+      <div class="number">01</div>
+      <h3>Kostenlos kennenlernen</h3>
+      <p>In einer 20-minütigen Probestunde lernen wir uns kennen und besprechen den Lernbedarf.</p>
+    </div>
+    <div class="step">
+      <div class="number">02</div>
+      <h3>Festen Termin vereinbaren</h3>
+      <p>Wir stimmen einen festen wöchentlichen Unterrichtstermin ab.</p>
+    </div>
+    <div class="step">
+      <div class="number">03</div>
+      <h3>Gemeinsam lernen</h3>
+      <p>Der regelmäßige Einzelunterricht findet bequem über Zoom statt.</p>
+    </div>
   </div>
-  <div class="step">
-   <div class="number">03</div>
-   <h3>Gemeinsam starten</h3>
-   <p>Nach Vertragsabschluss und Terminvereinbarung beginnt die individuelle Online-Lernförderung.</p>
-  </div>
- </div>
+</div>
 </section>
 
-<section class="dark">
- <div class="heading">
-  <div class="eyebrow">Unsere Zukunft</div>
-  <h2>Eine Akademie. Viele Möglichkeiten.</h2>
-  <p>MatheCampus wird Schritt für Schritt erweitert.</p>
- </div>
- <div class="cards">
-  <div class="card">
-   <h3>Mathematik</h3>
-   <p>Unser Startangebot mit individueller Online-Förderung.</p>
+<section class="dark" id="preise">
+<div class="container">
+  <div class="heading">
+    <div class="eyebrow">Unser Startangebot</div>
+    <h2>Einfach und transparent</h2>
+    <p>Regelmäßige individuelle Mathematikförderung zum festen Monatspreis.</p>
   </div>
-  <div class="card">
-   <h3>Weitere Schulfächer</h3>
-   <p>Perspektivisch Deutsch, Englisch und weitere Fächer.</p>
+  <div class="price-card">
+    <h3>MatheCampus Einzelunterricht</h3>
+    <div class="price">120 €</div>
+    <p>pro Monat</p>
+    <ul>
+      <li>4 Unterrichtseinheiten monatlich</li>
+      <li>Jeweils 45 Minuten</li>
+      <li>Persönlicher Einzelunterricht</li>
+      <li>Online über Zoom</li>
+      <li>Fester wöchentlicher Termin</li>
+      <li>Monatlich kündbar gemäß Vertrag</li>
+    </ul>
+    <a href="#kontakt" class="btn">Jetzt anfragen</a>
+    <p class="note">Die 20-minütige Probestunde ist kostenlos und unverbindlich.</p>
   </div>
-  <div class="card">
-   <h3>Kleingruppen</h3>
-   <p>Später ergänzend zum Einzelunterricht: Online-Kurse mit maximal sechs Schülern.</p>
+</div>
+</section>
+
+<section id="faq">
+<div class="container">
+  <div class="heading">
+    <div class="eyebrow">Häufige Fragen</div>
+    <h2>Gut zu wissen</h2>
   </div>
- </div>
+  <details>
+    <summary>Wie findet der Unterricht statt?</summary>
+    <p>Der Unterricht findet online über Zoom statt. Die Zugangsdaten erhalten Sie nach der Terminvereinbarung.</p>
+  </details>
+  <details>
+    <summary>Ist die Probestunde kostenlos?</summary>
+    <p>Ja. Die erste Kennenlernstunde dauert 20 Minuten und ist kostenlos und unverbindlich.</p>
+  </details>
+  <details>
+    <summary>Gibt es feste Unterrichtszeiten?</summary>
+    <p>Ja. Wir vereinbaren einen festen wöchentlichen Termin, damit eine regelmäßige Lernroutine entstehen kann.</p>
+  </details>
+  <details>
+    <summary>Für welche Klassenstufen ist MatheCampus geeignet?</summary>
+    <p>Wir bieten Mathematikunterricht von der Vorschule bis zur Abiturvorbereitung an. Der konkrete Lernbedarf wird vorab besprochen.</p>
+  </details>
+</div>
 </section>
 
 <section id="kontakt">
- <div class="heading">
-  <div class="eyebrow">Jetzt kennenlernen</div>
-  <h2>Der erste Schritt beginnt hier.</h2>
-  <p>Fragen Sie unverbindlich Unterricht für Ihr Kind an.</p>
- </div>
+<div class="container">
+  <div class="heading">
+    <div class="eyebrow">Jetzt kennenlernen</div>
+    <h2>Vereinbaren Sie eine kostenlose Probestunde</h2>
+    <p>Schicken Sie uns eine unverbindliche Anfrage. Wir melden uns zur Terminabstimmung.</p>
+  </div>
 
- <div class="formbox">
-  <form id="anmeldung">
-   <div class="formgrid">
-    <div class="field">
-     <label for="eltern">Name des Elternteils *</label>
-     <input id="eltern" name="eltern" required>
-    </div>
-    <div class="field">
-     <label for="email">E-Mail-Adresse *</label>
-     <input id="email" name="email" type="email" required>
-    </div>
-    <div class="field">
-     <label for="telefon">Telefonnummer</label>
-     <input id="telefon" name="telefon" type="tel">
-    </div>
-    <div class="field">
-     <label for="klasse">Klassenstufe *</label>
-     <select id="klasse" name="klasse" required>
-      <option value="">Bitte auswählen</option>
-      <option>Klasse 1–4</option>
-      <option>Klasse 5–7</option>
-      <option>Klasse 8–10</option>
-      <option>Klasse 11–13</option>
-      <option>Sonstige</option>
-     </select>
-    </div>
-    <div class="field">
-     <label for="schule">Schulform</label>
-     <select id="schule" name="schule">
-      <option>Bitte auswählen</option>
-      <option>Grundschule</option>
-      <option>Realschule</option>
-      <option>Gymnasium</option>
-      <option>Gesamtschule</option>
-      <option>Andere</option>
-     </select>
-    </div>
-    <div class="field">
-     <label for="ziel">Gewünschte Förderung</label>
-     <select id="ziel" name="ziel">
-      <option>Bitte auswählen</option>
-      <option>Regelmäßige Mathematikförderung</option>
-      <option>Prüfungsvorbereitung</option>
-      <option>Klassenarbeiten</option>
-      <option>Lernlücken schließen</option>
-      <option>Sonstiges</option>
-     </select>
-    </div>
-    <div class="field full">
-     <label for="nachricht">Ihre Nachricht</label>
-     <textarea id="nachricht" name="nachricht" placeholder="Wie können wir Ihrem Kind helfen?"></textarea>
-    </div>
-    <div class="field full">
-     <label style="font-weight:normal">
-      <input type="checkbox" required style="width:auto">
-      Ich bestätige, dass ich die Datenschutzhinweise zur Kenntnis genommen habe. *
-     </label>
-    </div>
-   </div>
-   <button class="btn" type="submit">Anfrage per E-Mail senden →</button>
-   <p class="small">
-    Die Anfrage ist unverbindlich und stellt noch keine Kursbuchung
-    oder einen Vertragsabschluss dar. Beim Absenden öffnet sich
-    dein E-Mail-Programm.
-   </p>
-  </form>
- </div>
+  <div class="contact">
+    <form id="anfrage">
+      <div class="form-grid">
+
+        <div class="field">
+          <label for="eltern">Name eines Elternteils *</label>
+          <input id="eltern" name="eltern" required>
+        </div>
+
+        <div class="field">
+          <label for="email">E-Mail-Adresse *</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+
+        <div class="field">
+          <label for="klasse">Klassenstufe *</label>
+          <select id="klasse" name="klasse" required>
+            <option value="">Bitte auswählen</option>
+            <option>Vorschule</option>
+            <option>Grundschule 1–4</option>
+            <option>Klasse 5–7</option>
+            <option>Klasse 8–10</option>
+            <option>Oberstufe 11–13</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="ziel">Unterstützungsbedarf</label>
+          <select id="ziel" name="ziel">
+            <option>Regelmäßige Mathematikförderung</option>
+            <option>Klassenarbeitsvorbereitung</option>
+            <option>Abiturvorbereitung</option>
+            <option>Lernlücken schließen</option>
+            <option>Sonstiges</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="tag">Bevorzugter Wochentag *</label>
+          <select id="tag" name="tag" required>
+            <option value="">Bitte auswählen</option>
+            <option>Montag</option>
+            <option>Dienstag</option>
+            <option>Mittwoch</option>
+            <option>Donnerstag</option>
+            <option>Freitag</option>
+            <option>Samstag</option>
+            <option>Sonntag</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="zeit">Bevorzugte Uhrzeit *</label>
+          <select id="zeit" name="zeit" required>
+            <option value="">Bitte auswählen</option>
+            <option>Vormittags</option>
+            <option>14:00–16:00 Uhr</option>
+            <option>16:00–18:00 Uhr</option>
+            <option>18:00–20:00 Uhr</option>
+            <option>Andere Uhrzeit</option>
+          </select>
+        </div>
+
+        <div class="field full">
+          <label for="nachricht">Nachricht (optional)</label>
+          <textarea id="nachricht" name="nachricht" placeholder="Welche Themen sollen wir besprechen?"></textarea>
+        </div>
+
+      </div>
+
+      <button type="submit" class="btn">Kostenlose Probestunde anfragen</button>
+      <p class="small">Die Anfrage ist unverbindlich. Es erfolgt noch keine automatische Buchung.</p>
+      <p id="status" class="small" role="status"></p>
+    </form>
+  </div>
+</div>
 </section>
 
+<section id="impressum">
+<div class="container">
+  <div class="heading"><h2>Impressum</h2></div>
+  <div class="legal">
+    <strong>Vor Veröffentlichung vervollständigen:</strong><br>
+    Rechtlich verantwortliche Person bzw. Unternehmensangaben,
+    ladungsfähige Anschrift und weitere gesetzlich erforderliche Angaben.
+    Die Marke MatheCampus allein ersetzt die Angaben im Impressum nicht.
+  </div>
+</div>
+</section>
 
+<section id="datenschutz">
+<div class="container">
+  <div class="heading"><h2>Datenschutz</h2></div>
+  <div class="legal">
+    <strong>Vor Veröffentlichung vervollständigen:</strong><br>
+    Datenschutzerklärung mit Angaben zum Hosting über GitHub Pages,
+    zur Verarbeitung von Anfragen, zu Zoom und zu den tatsächlich
+    verwendeten Diensten. Die endgültige Erklärung muss zu den
+    tatsächlichen Abläufen passen.
+  </div>
+</div>
+</section>
 
+</main>
 
 <footer>
- <div class="footergrid">
-  <div>
-   <h3 style="font-size:25px">Mathe<span style="color:#d8b66e">Campus</span></h3>
-   <p>Die digitale Lernakademie.</p>
-   <p>Individuell. Digital. Persönlich.</p>
-  </div>
-  <div>
-   <h3>Kontakt</h3>
-   <p><a href="mailto:mathecampus4@gmail.com">mathecampus4@gmail.com</a></p>
-  </div>
-  <div>
-   <h3>Informationen</h3>
-   <p><a href="#impressum">Impressum</a></p>
-   <p><a href="#datenschutz">Datenschutz</a></p>
-  </div>
- </div>
- <div class="copyright">
-  © 2026 MatheCampus – Alle Rechte vorbehalten.
- </div>
+<div class="container">
+  <h2 style="color:white">Mathe<span class="gold">Campus</span></h2>
+  <p>Die digitale Mathematikschule</p>
+  <p>Kontakt: <a href="mailto:mathecampus4@gmail.com">mathecampus4@gmail.com</a></p>
+  <p><a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></p>
+  <p style="margin-top:20px;font-size:12px">© 2027 MatheCampus</p>
+</div>
 </footer>
 
 <script>
-document.getElementById("anmeldung").addEventListener("submit",function(e){
- e.preventDefault();
+document.getElementById("anfrage").addEventListener("submit", function(e) {
+  e.preventDefault();
 
- const f=new FormData(this);
+  if (!this.reportValidity()) return;
 
- const betreff=encodeURIComponent(
-  "Neue Unterrichtsanfrage – MatheCampus"
- );
+  const f = new FormData(this);
 
- const inhalt=encodeURIComponent(
-  "Neue Anfrage über die MatheCampus-Webseite\n\n"+
-  "Elternteil: "+f.get("eltern")+"\n"+
-  "E-Mail: "+f.get("email")+"\n"+
-  "Telefon: "+f.get("telefon")+"\n"+
-  "Klassenstufe: "+f.get("klasse")+"\n"+
-  "Schulform: "+f.get("schule")+"\n"+
-  "Förderung: "+f.get("ziel")+"\n"+
-  "Nachricht: "+f.get("nachricht")
- );
+  const subject = encodeURIComponent("Kostenlose Probestunde – MatheCampus");
 
- window.location.href=
-  "mailto:mathecampus4@gmail.com?subject="+betreff+
-  "&body="+inhalt;
+  const body = encodeURIComponent(
+    "Neue Anfrage für MatheCampus\n\n" +
+    "Elternteil: " + f.get("eltern") + "\n" +
+    "E-Mail: " + f.get("email") + "\n" +
+    "Klassenstufe: " + f.get("klasse") + "\n" +
+    "Unterstützung: " + f.get("ziel") + "\n" +
+    "Wochentag: " + f.get("tag") + "\n" +
+    "Uhrzeit: " + f.get("zeit") + "\n" +
+    "Nachricht: " + f.get("nachricht")
+  );
+
+  document.getElementById("status").textContent =
+    "Dein E-Mail-Programm wird geöffnet. Bitte prüfe die Nachricht und sende sie ab.";
+
+  window.location.href =
+    "mailto:mathecampus4@gmail.com?subject=" + subject + "&body=" + body;
 });
 </script>
 
 </body>
 </html>
-<section id="preise" style="background:#09182e;color:white;padding:85px 8%">
-  <div style="text-align:center;margin-bottom:35px">
-    <div style="color:#d8b66e;letter-spacing:3px">UNSER STARTANGEBOT</div>
-    <h2 style="font-size:35px;margin:12px">Individueller Mathematikunterricht</h2>
-    <p style="color:#c4cede">Persönlich. Digital. Individuell.</p>
-  </div>
 
-  <div style="max-width:470px;margin:auto;background:#112947;
-  border:1px solid #d8b66e;border-radius:10px;padding:35px;
-  text-align:center">
 
-    <h3 style="color:#d8b66e;font-size:25px">MatheCampus Einzelunterricht</h3>
 
-    <div style="font-size:48px;color:#d8b66e;font-weight:bold;
-    margin:20px 0">120 €</div>
 
-    <p>pro Monat</p>
-    <hr style="border-color:#526079;margin:22px 0">
 
-    <p>✓ 4 Unterrichtsstunden pro Monat</p>
-    <p>✓ Je 45 Minuten Einzelunterricht</p>
-    <p>✓ Ausschließlich online</p>
-    <p>✓ Individuelle Lernförderung</p>
-    <p>✓ Vorschule bis Abitur</p>
-    <p>✓ Monatlich kündbar</p>
 
-    <hr style="border-color:#526079;margin:22px 0">
 
-    <p style="color:#d8b66e;font-weight:bold">
-      Zusätzlicher fünfter Termin nach Vereinbarung.
-    </p>
 
-    <a href="#kontakt" style="display:inline-block;
-    background:#d8b66e;color:#09182e;padding:14px 25px;
-    border-radius:4px;font-weight:bold;margin-top:22px">
-      Jetzt Unterricht anfragen
-    </a>
-  </div>
 
-  <p style="text-align:center;color:#c4cede;
-  font-size:12px;margin-top:22px">
-    Die Anmeldung ist zunächst unverbindlich.
-    Ein Unterrichtsvertrag wird separat abgeschlossen.
-  </p>
-</section>
+
+
+
+
+
+
 
 

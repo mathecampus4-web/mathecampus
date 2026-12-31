@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MatheCampus – deutschsprachiger Online-Mathematikunterricht von der Vorschule bis zum Abitur. Individuelle Nachhilfe über Zoom in Deutschland und weltweit.">
 <title>MatheCampus – Die digitale Mathematikschule</title>
-<meta name="description" content="Persönlicher Online-Mathematikunterricht von der Vorschule bis zum Abitur. Jetzt kostenlose Probestunde vereinbaren.">
 
 <style>
 :root {
@@ -15,25 +16,26 @@
   --text:#28384c;
 }
 * {box-sizing:border-box;margin:0;padding:0}
-html {scroll-behavior:smooth;scroll-padding-top:80px}
+html {scroll-behavior:smooth;scroll-padding-top:85px}
 body {font-family:Arial,sans-serif;background:var(--cream);color:var(--text);line-height:1.7}
 .container {width:90%;max-width:1100px;margin:auto}
 header {background:var(--navy);color:white;position:sticky;top:0;z-index:10}
 .nav {min-height:75px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo {font-size:26px;font-weight:bold}
+.logo {font-size:26px;font-weight:bold;text-decoration:none;color:white}
 .logo span {color:var(--gold)}
-nav {display:flex;gap:22px;align-items:center}
+nav {display:flex;gap:22px;align-items:center;flex-wrap:wrap}
 nav a {color:white;text-decoration:none;font-size:14px}
 nav a:hover {color:var(--gold)}
 .btn {display:inline-block;background:var(--gold);color:var(--navy);padding:13px 23px;border-radius:5px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
 .btn:hover {background:#edcf91}
 .hero {background:linear-gradient(120deg,#0b1c34,#1a3b5c);color:white;padding:100px 0}
-.hero-content {max-width:760px}
+.hero-content {max-width:780px}
 .eyebrow {color:var(--gold);font-size:13px;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
 h1 {font-size:clamp(38px,6vw,62px);line-height:1.15;margin:18px 0}
 .hero p {font-size:19px;color:#d4deea;margin-bottom:28px}
+.hero-note {margin-top:22px;font-size:14px;color:#d4deea}
 section {padding:75px 0}
-.heading {text-align:center;max-width:720px;margin:0 auto 40px}
+.heading {text-align:center;max-width:760px;margin:0 auto 40px}
 .heading h2 {font-size:36px;color:var(--navy);line-height:1.2;margin:10px 0}
 .heading p {color:#68778a}
 .cards {display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -71,10 +73,15 @@ summary {font-weight:bold;color:var(--navy);cursor:pointer}
 details p {margin-top:10px;color:#68778a}
 footer {background:#050f20;color:#c4cede;padding:40px 0}
 footer a {color:var(--gold)}
-.legal {background:#fff8e9;border:1px dashed #b18b46;padding:20px;border-radius:7px;font-size:14px}
+.legal {background:white;border:1px solid #e6e1d8;padding:25px;border-radius:8px}
+.legal h3 {color:var(--navy);margin:22px 0 7px}
+.legal p {margin:8px 0}
+.legal ul {margin:8px 0 8px 22px}
+.legal a {color:#244d7a;overflow-wrap:anywhere}
+.international {background:#eee9dc;padding:22px;border-radius:9px;text-align:center;margin-top:30px}
 @media(max-width:750px) {
   .nav {flex-wrap:wrap;padding:14px 0}
-  nav {gap:12px;flex-wrap:wrap}
+  nav {gap:12px}
   nav a {font-size:12px}
   .hero {padding:70px 0}
   .cards,.steps,.form-grid {grid-template-columns:1fr}
@@ -86,11 +93,10 @@ footer a {color:var(--gold)}
 </head>
 
 <body>
-
 <header>
 <div class="container nav">
-  <a href="#start" class="logo" style="color:white;text-decoration:none">Mathe<span>Campus</span></a>
-  <nav>
+  <a href="#start" class="logo">Mathe<span>Campus</span></a>
+  <nav aria-label="Hauptnavigation">
     <a href="#angebot">Angebot</a>
     <a href="#konzept">Konzept</a>
     <a href="#preise">Preise</a>
@@ -106,10 +112,15 @@ footer a {color:var(--gold)}
   <div class="eyebrow">Die digitale Mathematikschule</div>
   <h1>Mathematik verstehen.<br><span class="gold">Selbstvertrauen gewinnen.</span></h1>
   <p>
-    Persönlicher Online-Mathematikunterricht von der Vorschule
-    bis zum Abitur. Individuell, verständlich und Schritt für Schritt.
+    Persönlicher deutschsprachiger Online-Mathematikunterricht
+    von der Vorschule bis zum Abitur. Individuell, verständlich
+    und Schritt für Schritt.
   </p>
   <a href="#kontakt" class="btn">20 Minuten kostenlos kennenlernen</a>
+  <div class="hero-note">
+    Online-Unterricht für deutschsprachige Schülerinnen und Schüler
+    in Deutschland und im Ausland.
+  </div>
 </div>
 </section>
 
@@ -118,7 +129,7 @@ footer a {color:var(--gold)}
   <div class="heading">
     <div class="eyebrow">Unser Angebot</div>
     <h2>Mathematik für jede Lernstufe</h2>
-    <p>Wir unterstützen Schülerinnen und Schüler entsprechend ihrem Lernstand und ihren individuellen Zielen.</p>
+    <p>MatheCampus unterstützt Schülerinnen und Schüler entsprechend ihrem Lernstand und ihren individuellen Zielen.</p>
   </div>
 
   <div class="cards">
@@ -138,6 +149,11 @@ footer a {color:var(--gold)}
       <p>Analysis, Stochastik, analytische Geometrie und gezielte Abiturvorbereitung.</p>
     </div>
   </div>
+
+  <div class="international">
+    <h3>Deutschsprachiger Unterricht – auch im Ausland</h3>
+    <p>MatheCampus richtet sich an Familien in Deutschland und an deutschsprachige Familien weltweit, deren Kinder Mathematik auf Deutsch lernen möchten.</p>
+  </div>
 </div>
 </section>
 
@@ -152,6 +168,7 @@ footer a {color:var(--gold)}
   <p><span class="gold">✓</span> Gezieltes Schließen von Lernlücken</p>
   <p><span class="gold">✓</span> Vorbereitung auf Klassenarbeiten und Prüfungen</p>
   <p><span class="gold">✓</span> Persönliche Lernziele und regelmäßige Übungen</p>
+  <p><span class="gold">✓</span> Deutschsprachiger Unterricht unabhängig vom Wohnort</p>
 </div>
 </section>
 
@@ -170,7 +187,7 @@ footer a {color:var(--gold)}
     <div class="step">
       <div class="number">02</div>
       <h3>Festen Termin vereinbaren</h3>
-      <p>Wir stimmen einen festen wöchentlichen Unterrichtstermin ab.</p>
+      <p>Wir stimmen einen festen wöchentlichen Unterrichtstermin ab. Bei Familien im Ausland berücksichtigen wir die Zeitverschiebung.</p>
     </div>
     <div class="step">
       <div class="number">03</div>
@@ -228,6 +245,14 @@ footer a {color:var(--gold)}
     <summary>Für welche Klassenstufen ist MatheCampus geeignet?</summary>
     <p>Wir bieten Mathematikunterricht von der Vorschule bis zur Abiturvorbereitung an. Der konkrete Lernbedarf wird vorab besprochen.</p>
   </details>
+  <details>
+    <summary>Kann mein Kind auch aus dem Ausland teilnehmen?</summary>
+    <p>Ja. Der Unterricht findet online und auf Deutsch statt. Wir stimmen den Termin unter Berücksichtigung der jeweiligen Zeitverschiebung ab.</p>
+  </details>
+  <details>
+    <summary>Werden die Unterrichtsstunden aufgezeichnet?</summary>
+    <p>Nein. MatheCampus zeichnet die Unterrichtsstunden nicht auf.</p>
+  </details>
 </div>
 </section>
 
@@ -236,7 +261,7 @@ footer a {color:var(--gold)}
   <div class="heading">
     <div class="eyebrow">Jetzt kennenlernen</div>
     <h2>Vereinbaren Sie eine kostenlose Probestunde</h2>
-    <p>Schicken Sie uns eine unverbindliche Anfrage. Wir melden uns zur Terminabstimmung.</p>
+    <p>Schicken Sie MatheCampus eine unverbindliche Anfrage. Wir melden uns zur Terminabstimmung.</p>
   </div>
 
   <div class="contact">
@@ -245,12 +270,12 @@ footer a {color:var(--gold)}
 
         <div class="field">
           <label for="eltern">Name eines Elternteils *</label>
-          <input id="eltern" name="eltern" required>
+          <input id="eltern" name="eltern" autocomplete="name" required>
         </div>
 
         <div class="field">
           <label for="email">E-Mail-Adresse *</label>
-          <input id="email" name="email" type="email" required>
+          <input id="email" name="email" type="email" autocomplete="email" required>
         </div>
 
         <div class="field">
@@ -263,6 +288,11 @@ footer a {color:var(--gold)}
             <option>Klasse 8–10</option>
             <option>Oberstufe 11–13</option>
           </select>
+        </div>
+
+        <div class="field">
+          <label for="land">Wohnsitzland</label>
+          <input id="land" name="land" placeholder="z. B. Deutschland">
         </div>
 
         <div class="field">
@@ -290,28 +320,21 @@ footer a {color:var(--gold)}
           </select>
         </div>
 
-        <div class="field">
-          <label for="zeit">Bevorzugte Uhrzeit *</label>
-          <select id="zeit" name="zeit" required>
-            <option value="">Bitte auswählen</option>
-            <option>Vormittags</option>
-            <option>14:00–16:00 Uhr</option>
-            <option>16:00–18:00 Uhr</option>
-            <option>18:00–20:00 Uhr</option>
-            <option>Andere Uhrzeit</option>
-          </select>
+        <div class="field full">
+          <label for="zeit">Bevorzugte Uhrzeit und Zeitzone *</label>
+          <input id="zeit" name="zeit" placeholder="z. B. 16–18 Uhr, deutsche Zeit" required>
         </div>
 
         <div class="field full">
           <label for="nachricht">Nachricht (optional)</label>
-          <textarea id="nachricht" name="nachricht" placeholder="Welche Themen sollen wir besprechen?"></textarea>
+          <textarea id="nachricht" name="nachricht" placeholder="Welche Themen sollen wir besprechen? Bitte keine sensiblen persönlichen Angaben eintragen."></textarea>
         </div>
 
       </div>
 
       <button type="submit" class="btn">Kostenlose Probestunde anfragen</button>
-      <p class="small">Die Anfrage ist unverbindlich. Es erfolgt noch keine automatische Buchung.</p>
-      <p id="status" class="small" role="status"></p>
+      <p class="small">Mit dem Absenden wird Ihr E-Mail-Programm geöffnet. Die Anfrage wird erst versendet, wenn Sie die vorbereitete E-Mail selbst abschicken. Es erfolgt noch keine automatische Buchung.</p>
+      <p id="status" class="small" role="status" aria-live="polite"></p>
     </form>
   </div>
 </div>
@@ -321,23 +344,72 @@ footer a {color:var(--gold)}
 <div class="container">
   <div class="heading"><h2>Impressum</h2></div>
   <div class="legal">
-    <strong>Vor Veröffentlichung vervollständigen:</strong><br>
-    Rechtlich verantwortliche Person bzw. Unternehmensangaben,
-    ladungsfähige Anschrift und weitere gesetzlich erforderliche Angaben.
-    Die Marke MatheCampus allein ersetzt die Angaben im Impressum nicht.
+    <h3>Angaben gemäß § 5 DDG</h3>
+    <p><strong>Wida Nouri</strong><br>
+    MatheCampus – Die digitale Mathematikschule<br>
+    Jungmannstraße 11<br>
+    65933 Frankfurt am Main<br>
+    Deutschland</p>
+
+    <h3>Kontakt</h3>
+    <p>E-Mail: <a href="mailto:mathecampus4@gmail.com">mathecampus4@gmail.com</a></p>
+
+    <h3>Art der Tätigkeit</h3>
+    <p>Online-Mathematikunterricht und individuelle Nachhilfe für Schülerinnen und Schüler von der Vorschule bis zum Abitur.</p>
   </div>
 </div>
 </section>
 
 <section id="datenschutz">
 <div class="container">
-  <div class="heading"><h2>Datenschutz</h2></div>
+  <div class="heading"><h2>Datenschutzerklärung</h2></div>
   <div class="legal">
-    <strong>Vor Veröffentlichung vervollständigen:</strong><br>
-    Datenschutzerklärung mit Angaben zum Hosting über GitHub Pages,
-    zur Verarbeitung von Anfragen, zu Zoom und zu den tatsächlich
-    verwendeten Diensten. Die endgültige Erklärung muss zu den
-    tatsächlichen Abläufen passen.
+
+    <h3>1. Verantwortliche</h3>
+    <p>Verantwortlich für die Verarbeitung personenbezogener Daten auf dieser Website ist:</p>
+    <p>Wida Nouri<br>
+    MatheCampus – Die digitale Mathematikschule<br>
+    Jungmannstraße 11<br>
+    65933 Frankfurt am Main<br>
+    Deutschland<br>
+    E-Mail: <a href="mailto:mathecampus4@gmail.com">mathecampus4@gmail.com</a></p>
+
+    <h3>2. Allgemeine Hinweise</h3>
+    <p>Wir verarbeiten personenbezogene Daten nur, soweit dies zur Bereitstellung dieser Website, zur Bearbeitung von Anfragen und zur Durchführung des angebotenen Mathematikunterrichts erforderlich ist. Die Verarbeitung erfolgt nach den Vorgaben der Datenschutz-Grundverordnung (DSGVO).</p>
+
+    <h3>3. Hosting über GitHub Pages</h3>
+    <p>Diese Website wird über GitHub Pages bereitgestellt. Anbieter ist GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA.</p>
+    <p>Beim Aufruf der Website verarbeitet GitHub technische Zugriffsdaten. Dazu gehört insbesondere die IP-Adresse. Nach Angaben von GitHub werden IP-Adressen von Besuchern der GitHub-Pages-Websites zu Sicherheitszwecken protokolliert.</p>
+    <p>Die Verarbeitung dient der technischen Bereitstellung, Sicherheit und Stabilität der Website. Weitere Informationen finden Sie in der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von GitHub</a>.</p>
+
+    <h3>4. Kontaktaufnahme per E-Mail</h3>
+    <p>Wenn Sie MatheCampus per E-Mail kontaktieren, werden die übermittelten Angaben, insbesondere Ihre E-Mail-Adresse, Ihr Name und der Inhalt Ihrer Nachricht, zur Bearbeitung Ihrer Anfrage verarbeitet.</p>
+    <p>Die Verarbeitung erfolgt zur Durchführung vorvertraglicher Maßnahmen bzw. zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b DSGVO) oder aufgrund unseres berechtigten Interesses an der Kommunikation mit Interessenten (Art. 6 Abs. 1 lit. f DSGVO).</p>
+    <p>Für den Empfang und die Verwaltung unserer E-Mails nutzen wir Gmail von Google. Informationen zur Datenverarbeitung finden Sie in der <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von Google</a>.</p>
+
+    <h3>5. Anfrageformular</h3>
+    <p>Das Anfrageformular auf dieser Website übermittelt Daten nicht automatisch an einen Server. Beim Absenden wird lediglich das auf Ihrem Gerät eingerichtete E-Mail-Programm mit einer vorbereiteten Nachricht geöffnet. Sie entscheiden selbst, ob Sie diese E-Mail abschicken.</p>
+    <p>Die Nachricht kann Angaben zum Namen eines Elternteils, zur E-Mail-Adresse, Klassenstufe, zum Wohnsitzland, zum gewünschten Unterricht und zu einer freiwilligen Nachricht enthalten. Bitte übermitteln Sie keine unnötigen oder besonders sensiblen persönlichen Daten.</p>
+    <p>Erst wenn Sie die E-Mail tatsächlich versenden und sie bei MatheCampus eingeht, werden die darin enthaltenen Angaben zur Bearbeitung Ihrer Anfrage verarbeitet.</p>
+
+    <h3>6. Online-Unterricht über Zoom</h3>
+    <p>Für den Online-Unterricht verwenden wir Zoom. Dabei können insbesondere Anzeigename, technische Verbindungsdaten sowie Audio- und Videodaten verarbeitet werden, soweit diese für die Teilnahme am Unterricht erforderlich sind.</p>
+    <p>MatheCampus zeichnet Unterrichtsstunden nicht auf. Zoom kann im Rahmen seiner eigenen Dienste technische Nutzungs- und Verbindungsdaten verarbeiten. Weitere Informationen finden Sie in der <a href="https://www.zoom.com/en/trust/privacy/privacy-statement/" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von Zoom</a>.</p>
+    <p>Zoom ist ein international tätiger Anbieter. Eine Verarbeitung oder Übermittlung von Daten außerhalb des Europäischen Wirtschaftsraums kann nach den Datenschutzbedingungen von Zoom stattfinden. Bitte informieren Sie sich vor der Teilnahme auch über die Datenschutzinformationen von Zoom.</p>
+
+    <h3>7. Cookies und Analyse</h3>
+    <p>Diese Website verwendet nach dem derzeitigen technischen Stand keine eigenen Analyse- oder Werbe-Tracking-Dienste und bindet keine externen Schriftarten oder Social-Media-Plugins ein. GitHub Pages kann technisch erforderliche Zugriffsdaten verarbeiten (siehe Abschnitt 3).</p>
+
+    <h3>8. Speicherdauer</h3>
+    <p>Anfragen werden nur so lange gespeichert, wie dies zur Bearbeitung der Anfrage und für eventuell anschließende Vertrags- oder Geschäftsbeziehungen erforderlich ist. Gesetzliche Aufbewahrungspflichten bleiben unberührt.</p>
+
+    <h3>9. Ihre Rechte</h3>
+    <p>Sie haben im Rahmen der gesetzlichen Voraussetzungen das Recht auf Auskunft über Ihre gespeicherten personenbezogenen Daten sowie auf Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit. Außerdem können Sie einer Verarbeitung widersprechen, soweit die gesetzlichen Voraussetzungen dafür vorliegen.</p>
+    <p>Sie haben zudem das Recht, sich bei einer Datenschutzaufsichtsbehörde zu beschweren.</p>
+
+    <h3>10. Aktualität</h3>
+    <p>Diese Datenschutzerklärung wird angepasst, wenn sich die Website, die verwendeten Dienste oder die Datenverarbeitung ändern.</p>
+
   </div>
 </div>
 </section>
@@ -348,16 +420,18 @@ footer a {color:var(--gold)}
 <div class="container">
   <h2 style="color:white">Mathe<span class="gold">Campus</span></h2>
   <p>Die digitale Mathematikschule</p>
+  <p>Deutschsprachiger Online-Unterricht in Deutschland und weltweit.</p>
   <p>Kontakt: <a href="mailto:mathecampus4@gmail.com">mathecampus4@gmail.com</a></p>
   <p><a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></p>
-  <p style="margin-top:20px;font-size:12px">© 2027 MatheCampus</p>
+  <p style="margin-top:20px;font-size:12px">© <span id="jahr"></span> MatheCampus</p>
 </div>
 </footer>
 
 <script>
+document.getElementById("jahr").textContent = new Date().getFullYear();
+
 document.getElementById("anfrage").addEventListener("submit", function(e) {
   e.preventDefault();
-
   if (!this.reportValidity()) return;
 
   const f = new FormData(this);
@@ -369,14 +443,15 @@ document.getElementById("anfrage").addEventListener("submit", function(e) {
     "Elternteil: " + f.get("eltern") + "\n" +
     "E-Mail: " + f.get("email") + "\n" +
     "Klassenstufe: " + f.get("klasse") + "\n" +
+    "Wohnsitzland: " + f.get("land") + "\n" +
     "Unterstützung: " + f.get("ziel") + "\n" +
     "Wochentag: " + f.get("tag") + "\n" +
-    "Uhrzeit: " + f.get("zeit") + "\n" +
+    "Uhrzeit und Zeitzone: " + f.get("zeit") + "\n" +
     "Nachricht: " + f.get("nachricht")
   );
 
   document.getElementById("status").textContent =
-    "Dein E-Mail-Programm wird geöffnet. Bitte prüfe die Nachricht und sende sie ab.";
+    "Dein E-Mail-Programm wird geöffnet. Bitte prüfe die Nachricht und sende sie dort selbst ab.";
 
   window.location.href =
     "mailto:mathecampus4@gmail.com?subject=" + subject + "&body=" + body;
@@ -385,6 +460,17 @@ document.getElementById("anfrage").addEventListener("submit", function(e) {
 
 </body>
 </html>
+
+
+
+
+ 
+
+
+
+  
+
+
 
 
 
